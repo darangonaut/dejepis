@@ -4,8 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
-</head>
-<body>
 <title>Dějepis 17.–18. století</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:wght@500;700;800&family=Alegreya+Sans:wght@400;500;700&display=swap">
@@ -106,6 +104,8 @@ details.sec>summary .dot{width:10px;height:10px;border-radius:50%;flex:0 0 auto}
 .modepick .btn.primary small{color:var(--paper);opacity:.85}
 @media (prefers-reduced-motion:reduce){.card-inner,.progress>div{transition:none}}
 </style>
+</head>
+<body>
 
 <div class="wrap">
   <header>
@@ -116,18 +116,18 @@ details.sec>summary .dot{width:10px;height:10px;border-radius:50%;flex:0 0 auto}
   </header>
 
   <main>
-    <section id="v-notes"></section>
-    <section id="v-cards" hidden></section>
-    <section id="v-quiz" hidden></section>
-    <section id="v-years" hidden></section>
+    <section id="v-notes" role="tabpanel" aria-labelledby="tab-notes"></section>
+    <section id="v-cards" role="tabpanel" aria-labelledby="tab-cards" hidden></section>
+    <section id="v-quiz" role="tabpanel" aria-labelledby="tab-quiz" hidden></section>
+    <section id="v-years" role="tabpanel" aria-labelledby="tab-years" hidden></section>
   </main>
 </div>
 
 <nav class="tabs" role="tablist">
-  <button role="tab" data-v="notes" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h11l5 5v11H4z"/><path d="M8 12h8M8 16h6"/></svg>Výpisky</button>
-  <button role="tab" data-v="cards" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="6" width="14" height="14" rx="2"/><path d="M7 3h12a2 2 0 0 1 2 2v12"/></svg>Kartičky</button>
-  <button role="tab" data-v="quiz" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14M12 17.5v.5"/></svg>Kvíz</button>
-  <button role="tab" data-v="years" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v18M7 7h5M12 12h5M7 17h5"/></svg>Letopočty</button>
+  <button role="tab" id="tab-notes" aria-controls="v-notes" data-v="notes" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h11l5 5v11H4z"/><path d="M8 12h8M8 16h6"/></svg>Výpisky</button>
+  <button role="tab" id="tab-cards" aria-controls="v-cards" data-v="cards" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="6" width="14" height="14" rx="2"/><path d="M7 3h12a2 2 0 0 1 2 2v12"/></svg>Kartičky</button>
+  <button role="tab" id="tab-quiz" aria-controls="v-quiz" data-v="quiz" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14M12 17.5v.5"/></svg>Kvíz</button>
+  <button role="tab" id="tab-years" aria-controls="v-years" data-v="years" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v18M7 7h5M12 12h5M7 17h5"/></svg>Letopočty</button>
 </nav>
 
 <script>
@@ -543,9 +543,11 @@ let known=store.get("known",{});     // cardId -> true
 let wrong=store.get("wrong",{});     // quizId -> count
 const tcolor=t=>`var(--t-${t})`;
 
+// jen ID, které v datech pořád existují (po úpravě otázek by staré ID zvyšovaly počty)
+const wrongIds=()=>{const ids=new Set([...allQuiz(),...yearQuestions()].map(q=>q.id));return Object.keys(wrong).filter(id=>wrong[id]&&ids.has(id))};
 function stats(){
-  const k=Object.keys(known).filter(x=>known[x]).length;
-  const w=Object.keys(wrong).length;
+  const k=Object.keys(known).filter(x=>known[x]&&CARDS[x]).length;
+  const w=wrongIds().length;
   $("#stats").innerHTML=`<span class="chip">Umím ${k} / ${CARDS.length} kartiček</span>`+(w?`<span class="chip" style="background:var(--bad-soft);color:var(--bad)">${w} chyb k opakování</span>`:"");
 }
 
@@ -637,7 +639,7 @@ function renderQuiz(){
   const v=$("#v-quiz");v.innerHTML="<h2>Kvíz</h2>";
   if(!qMode){
     v.appendChild(filterBar(qTopic,k=>{qTopic=k;renderQuiz()}));
-    const n=Object.keys(wrong).length;
+    const n=wrongIds().length;
     const m=document.createElement("div");m.className="modepick";
     const opts=[["quick","Rychlý test",`15 náhodných otázek${qTopic!=="all"?" z tématu "+TOPICS[qTopic]:""}`,"primary"],["all","Všechny otázky",`celý kvíz, ${allQuiz().filter(q=>qTopic==="all"||q.t===qTopic).length} otázek`,""],["years","Letopočty","kdy se to stalo? vyber správný rok",""]];
     if(n)opts.push(["wrong","Opakovat chyby",`${n} otázek, které ti nešly`,"bad"]);
