@@ -68,7 +68,7 @@
 
 ## 3. Kolonie (str. 15–16)
 
-- Na jihu Severní Ameriky byli první **Španělé** (Mexiko, Florida); na východní pobřeží a do Kanady v 17. st. přicházeli **Francouzi**, **Angličané** a **Nizozemci**.
+- Severní Ameriku začali obsazovat nejprve **Nizozemci**, později **Francouzi** a **Angličané**.
 - Angličané – 17. st. kolonie na **východním pobřeží**; severní z nich = **Nová Anglie**. První trvalá kolonie: **Virginie (1607)**, pojmenována po **Alžbětě I.** („panenská královna“).
 - **Kanada** – hlavně **Francouzi** (obchod s kožešinami).
 - **New York** – založen **Nizozemci 1625** jako **Nový Amsterdam** na Manhattanu.
