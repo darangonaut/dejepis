@@ -146,11 +146,12 @@ const SECTIONS=[
 
 const $=s=>document.querySelector(s);
 const sheet=$("#sheet");
-let tfScore=0,tfDone=0;
+let tfScore=0,tfDone=0,tfLocked=false; // po „Ukázat všechny odpovědi“ se skóre už nepočítá (do obnovení stránky)
 SECTIONS.forEach((s,si)=>{
   const d=document.createElement("details");d.className="sec";if(si===0)d.open=true;
   d.innerHTML=`<summary><span class="n">${si+1}.</span>${s.title}<span class="c">${s.items.length} ${s.kind==="tf"?'<span class="score" id="tfs"></span>':""}</span></summary>`;
   const box=document.createElement("div");box.className="items";
+  if(s.kind==="tf")box.innerHTML='<p class="note" id="tfLock" role="status" style="margin:0;padding:10px 16px;border-bottom:1px dashed var(--line)" hidden>Odpovědi byly zobrazeny, skóre v této části se už nepočítá. Pro nový pokus obnov stránku.</p>';
   s.items.forEach(it=>{
     const el=document.createElement("div");el.className="item";
     if(s.kind==="tf"){
@@ -161,7 +162,7 @@ SECTIONS.forEach((s,si)=>{
         const ok=(b.dataset.v==="1")===it[1];
         bs.forEach(x=>{x.disabled=true;if((x.dataset.v==="1")===it[1])x.classList.add("ok")});
         if(!ok)b.classList.add("no");
-        tfDone++;if(ok)tfScore++;$("#tfs").textContent=`· ${tfScore}/${tfDone}`;
+        if(!tfLocked){tfDone++;if(ok)tfScore++;$("#tfs").textContent=`· ${tfScore}/${tfDone}`}
         ans.hidden=false;
       });
     }else{
@@ -177,7 +178,8 @@ SECTIONS.forEach((s,si)=>{
 // vždy otevřená jen jedna sekce
 const secs=[...document.querySelectorAll("details.sec")];
 secs.forEach(s=>s.addEventListener("toggle",()=>{if(!s.open)return;secs.forEach(o=>{if(o!==s)o.open=false});s.scrollIntoView({block:"start",behavior:"smooth"})}));
-$("#showAll").onclick=()=>document.querySelectorAll(".item").forEach(el=>{const a=el.querySelector(".ans"),r=el.querySelector(".reveal");if(r){a.hidden=false;r.hidden=true}else{a.hidden=false}});
+$("#showAll").onclick=()=>{tfLocked=true;$("#tfLock").hidden=false;showAll()};
+const showAll=()=>document.querySelectorAll(".item").forEach(el=>{const a=el.querySelector(".ans"),r=el.querySelector(".reveal");if(r){a.hidden=false;r.hidden=true}else{a.hidden=false}});
 $("#hideAll").onclick=()=>document.querySelectorAll(".item").forEach(el=>{const a=el.querySelector(".ans"),r=el.querySelector(".reveal");if(r){a.hidden=true;r.hidden=false}else if(!el.dataset.done){a.hidden=true}});
 </script>
 </body>
