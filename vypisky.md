@@ -17,7 +17,7 @@
 ### Stuartovci
 - **1603** umírá **Alžběta I.** (bezdětná, poslední **Tudorovna**) → nástupce **Jakub I. Stuart** (syn **Marie Stuartovny**, skotský král) → **personální unie** Anglie a Skotska. Stuartovci vládli přes 100 let.
   - *personální unie* = spojení nejméně dvou států osobou panovníka.
-- **Jakub I.:** tchán **Fridricha Falckého** („zimní král“) – pro české dějiny. Snažil se zavést **anglikánskou církev v katolickém Skotsku**. Za jeho vlády začala soustavnější **kolonizace Severní Ameriky**. Manželka Anna Dánská.
+- **Jakub I.:** tchán **Fridricha Falckého** („zimní král“) – pro české dějiny. Snažil se zavést **anglikánskou církev** (s biskupy) i v **presbyteriánském Skotsku**. Za jeho vlády začala soustavnější **kolonizace Severní Ameriky**. Manželka Anna Dánská.
 - **Karel I.** (syn Jakuba I.): chtěl vládnout **absolutisticky**, přestal svolávat parlament. Problém: **bez parlamentu nemohl vybírat daně**. Utlačoval puritány, vtrhl do **Irska a Skotska**.
   - **1640 krátký parlament** (hned ho rozpustil) → pak **dlouhý parlament (1640–1653)**.
   - **1642 občanská válka** mezi králem a parlamentem.
@@ -36,7 +36,7 @@
 ### Restaurace a slavná revoluce
 - **1660 restaurace Stuartovců** → **Karel II.** (syn Karla I.).
   - *restaurace* = uvedení do původního stavu.
-  - **1666 velký požár Londýna** (zastavil mor; přestavba – **Christopher Wren**, katedrála sv. Pavla).
+  - **1666 velký požár Londýna** (traduje se, že zastavil mor – ten ale už předtím ustupoval; přestavba – **Christopher Wren**, katedrála sv. Pavla).
   - Karel II. podporoval vědu → vznik **Královské společnosti (Royal Society)**.
 - **Jakub II.** (bratr Karla II.): absolutismus + katolictví → **slavná revoluce 1688**.
 - Trůn dostal **Vilém III. Oranžský** (manžel Jakubovy dcery **Marie**) – podmínka: podepsat **Listinu práv (1689)** → Anglie = **parlamentní (konstituční) monarchie**.
@@ -52,7 +52,7 @@
 ### Velká Británie
 - **Anna Stuartovna** (další dcera Jakuba II.) → **1707** spojením **Anglie a Skotska** vzniká **Království Velké Británie**. Slábne moc panovníka, roste vliv parlamentu.
 - **1714** nová dynastie – **Jiří I. Hannoverský** (přes matku **Žofii Hannoverskou**, vnučku Jakuba I., protestantka). Hannoverská dynastie do **1901** (smrt královny **Viktorie**).
-- Britská vlajka = vlajky anglická + skotská + irská.
+- Vlajka z roku 1707 = kříž anglický (sv. Jiří) + skotský (sv. Ondřej); irský kříž (sv. Patrik) přibyl až **1801** (připojení Irska) → dnešní britská vlajka.
 
 ### Politické strany a parlament
 - **Toryové** – konzervativní, podporují krále.
@@ -68,8 +68,8 @@
 
 ## 3. Kolonie (str. 15–16)
 
-- Severní Ameriku začali obsazovat nejprve **Nizozemci**, později **Francouzi** a **Angličané**.
-- Angličané – 17. st. kolonie na **východním pobřeží** = **Nová Anglie**. První trvalá kolonie: **Virginie (1607)**, pojmenována po **Alžbětě I.** („panenská královna“).
+- Na jihu Severní Ameriky byli první **Španělé** (Mexiko, Florida); na východní pobřeží a do Kanady v 17. st. přicházeli **Francouzi**, **Angličané** a **Nizozemci**.
+- Angličané – 17. st. kolonie na **východním pobřeží**; severní z nich = **Nová Anglie**. První trvalá kolonie: **Virginie (1607)**, pojmenována po **Alžbětě I.** („panenská královna“).
 - **Kanada** – hlavně **Francouzi** (obchod s kožešinami).
 - **New York** – založen **Nizozemci 1625** jako **Nový Amsterdam** na Manhattanu.
 - **Sedmiletá válka (1756–1763)** – v Americe Angličané × Francouzi → vyhráli **Angličané**, Francie ztratila kolonie.
@@ -79,8 +79,9 @@
 - **Commonwealth** = uskupení států, jejichž hlavou je britský panovník (Kanada, Austrálie, Indie…).
 - **Obchodní trojúhelník** (pol. 18. st.): **Evropa → Afrika** (šperky, zbraně), **Afrika → Amerika** (otroci – černoši), **Amerika → Evropa** (z Jižní Ameriky kakao, tabák, třtinový cukr; ze Severní Ameriky bavlna).
   - Indiáni na těžkou práci nestačili – umírali, neměli **imunitu** proti evropským nemocem.
-  - Z Afriky odvezeno cca **8 milionů lidí**; v **USA otroctví zrušeno 1865**.
-- **James Cook** – zmapoval Newfoundland a Labrador, **Nový Zéland**, **Austrálii**, objevil **Havajské ostrovy**; do Austrálie posíláni trestanci.
+  - Z Afriky odvezeno cca **12,5 milionu lidí** (plavbu přežilo asi 10,7 milionu); v **USA otroctví zrušeno 1865**.
+- **James Cook** – zmapoval Newfoundland a Labrador, **Nový Zéland**, **východní pobřeží Austrálie (1770)**, jako první Evropan doplul na **Havajské ostrovy** (1778); do Austrálie posíláni trestanci.
+  - Austrálii neobjevil: domorodí Austrálci tam žili desítky tisíc let, první Evropan (Nizozemec Willem Janszoon) tam připlul 1606.
 - Útlak domorodců: indiáni do **rezervací**, masakry (i Austrálie, Nový Zéland).
 - **Shrnutí:** 15.–16. st. kolonizují **Španělé a Portugalci**, 17.–18. st. **Holanďané, Francouzi a hlavně Britové** (Britové kolonizovali téměř **pětinu zemského povrchu**).
 
@@ -91,21 +92,21 @@
   - *kolek* = cenina potvrzující zaplacení poplatku.
 - **Clo na čaj** → **Bostonské pití čaje (1773)** – kolonisté převlečení za indiány vyházeli čaj do moře → sankce proti Bostonu.
 - **5. 9. 1774 – první kontinentální kongres:** **bojkot anglického zboží**, samospráva kolonií, lidské svobody.
-- **1775** – ozbrojené střety, dobrovolnická armáda, velitel **George Washington**.
+- **1775** – ozbrojené střety, dobrovolnická armáda, velitel **George Washington**. Od 1775 zasedá **druhý kontinentální kongres** (Filadelfie) – řídí válku, přijme Prohlášení nezávislosti.
 - **4. července 1776 – Prohlášení nezávislosti** (autor **Thomas Jefferson**) → 13 kolonií samostatných. (Den nezávislosti – 4. července.)
 - **Průběh války:** zpočátku vyhrávají Britové (lepší výzbroj, loďstvo, přesila); Washington válku otočil.
   - **Bitva u Saratogy (1777)** – klíčová → na stranu kolonistů **Francie, Španělsko, Nizozemí**.
 - **1783 mír ve Versailles** – Jiří III. uznal nezávislost **USA**.
 - První prezident **George Washington** (hl. město Washington D.C., vláda tam od 1800). **Kongres** = 2 komory: **Sněmovna reprezentantů** a **Senát**.
-- **Ústava USA 1787** (první psaná ústava), přepracována 4. 3. 1789.
+- **Ústava USA 1787** (první psaná ústava), v platnosti od 4. 3. 1789.
 - Vlajka původně **13 pruhů a 13 hvězd**; **Socha svobody** – dar Francie (1886).
 
 ## 5. Francie (str. 19–20)
 
-- **Ludvík XIII.** (od **1610**, nastoupil v 9 letech) – regentka matka **Marie Medicejská**, pomáhal **kardinál Richelieu** („šedá eminence“, Tři mušketýři – A. Dumas).
+- **Ludvík XIII.** (od **1610**, nastoupil v 8 letech) – regentka matka **Marie Medicejská**, později (od 1624) pomáhal **kardinál Richelieu** („šedá eminence“, Tři mušketýři – A. Dumas).
   - Posílení Francie, **oslabování Habsburků**, omezil **edikt nantský** (práva hugenotů), oslabil šlechtu → příprava **absolutismu**.
   - Manželka **Anna Rakouská**.
-- **Ludvík XIV. – „Král Slunce“**: nastoupil v **5 letech**, regentka matka + **kardinál Mazarin** (jeho vychovatel).
+- **Ludvík XIV. – „Král Slunce“**: nastoupil ve **4 letech**, regentka matka + **kardinál Mazarin** (jeho vychovatel).
   - Vládl **absolutisticky** – „**Stát jsem já**“. Opíral se o duchovenstvo, armádu, policii, úředníky; omezil šlechtu.
   - Zámek **Versailles** – sídlo králů (od 1682 do revoluce).
   - **1685 zrušil edikt nantský** → hugenoti odchází do exilu, Francie = **katolická** země.
